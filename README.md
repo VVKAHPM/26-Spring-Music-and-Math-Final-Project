@@ -85,7 +85,7 @@ $$L(\alpha) = L_{\text{data}} + \lambda_{\text{fifth}} \cdot P_{\text{fifth}} + 
 |---|------|------|
 | L_data | $\sum w_i \cdot \min_{t \in T[s_i]}(c_i - t)^2$ | 让音程尽量靠近纯律目标 |
 | P_fifth | $\sum_j \max(0, 696 - f_j)^2 + \max(0, f_j - 705)^2$ | 防止出现狼五度 |
-| P_color | $\max(0, 15 - s)^2 + \max(0, s - 60)^2$ | 保持调性色彩（$s$ = M3 方差） |
+| P_color | $\max(0, 10 - s)^2 + \max(0, s - 50)^2$ | 保持调性色彩（$s$ = M3 方差） |
 
 ### 音程目标集合的选择
 
