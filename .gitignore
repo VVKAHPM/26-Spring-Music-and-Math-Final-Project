@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Testing
+.pytest_cache/
+.coverage
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+
+# Generated outputs (audio, plots, retuned MIDI)
+data/output/
+
+# Local Claude Code settings
+.claude/
+
+# Project archive backup
+Bach.zip
+
+AGENTS.md
+CLAUDE.md
+
+ismir2025/
